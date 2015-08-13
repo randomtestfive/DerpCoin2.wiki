@@ -1,0 +1,1 @@
+These are the main "currency" within the mod. You use them for pretty much everything, from crafting to ammo.
